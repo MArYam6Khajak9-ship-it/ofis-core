@@ -1,0 +1,5 @@
+# Required Python packages for OFIS‑Core
+numpy>=1.23
+pandas>=1.5
+streamlit>=1.25
+python-dateutil>=2.8

@@ -1,0 +1,37 @@
+{
+  "total_wells": 20,
+  "total_lost_production": 7218,
+  "top1_cause": "Flow Assurance",
+  "top3_causes": [
+    {
+      "cause": "Flow Assurance",
+      "score": 0.5102315702222453
+    },
+    {
+      "cause": "Mechanical Failure",
+      "score": 0.3282391338133969
+    },
+    {
+      "cause": "Maintenance",
+      "score": 0.1615292959643579
+    }
+  ],
+  "cause_shares": [
+    {
+      "cause": "Flow Assurance",
+      "share": 0.45483513438625656
+    },
+    {
+      "cause": "Mechanical Failure",
+      "share": 0.32917705735660846
+    },
+    {
+      "cause": "Maintenance",
+      "share": 0.21598780825713493
+    }
+  ],
+  "num_critical_wells": 4,
+  "scores_sum": 1.0000000000000002,
+  "scores_consistent": true,
+  "seed": 123
+}

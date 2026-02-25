@@ -1,0 +1,4 @@
+cause,frequency,total_lost_production,weighted_loss,score,explanation
+Flow Assurance,7,3283,2954.7000000000003,0.5102315702222453,"Flow assurance problems involve the deposition of solids (wax, asphaltenes) or formation of hydrates that hinder fluid flow. Mitigation often involves chemical injection, heating, or pigging to maintain stable production."
+Mechanical Failure,7,2376,1900.8000000000002,0.3282391338133969,"Mechanical failure indicates that equipment such as pumps, valves, or surface facilities are malfunctioning. These failures can drastically reduce production and often require immediate maintenance or replacement to restore normal operations."
+Maintenance,6,1559,935.4,0.1615292959643579,"Scheduled or unscheduled maintenance events temporarily halt production to perform inspections, repairs, or upgrades. Although necessary, maintenance should be planned to minimize downtime and coordinated with field operations."
