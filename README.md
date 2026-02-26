@@ -61,4 +61,6 @@ A central registry defines default seeds for all synthetic scenarios to ensure r
 
 ## Contributing
 
-This project is intentionally simple to emphasize explainability and modularity.  Feel free to extend the rules, add new synthetic scenarios or improve the user interface.  Please avoid adding machine‑learning components or real data to this repository.
+   This project is intentionally simple to emphasize explainability and modularity.  Feel free to extend the rules, add new synthetic scenarios or improve the user interface.  Please avoid adding machine‑learning components or real data to this repository.
+pip install -r requirements.txt
+   pip install streamlit
